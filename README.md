@@ -1,4 +1,4 @@
-# chr-scripts
+# docker-chr-scripts
 Maintenance scripts for official MikroTik CHR Docker container images
 
 ## getimage.py
